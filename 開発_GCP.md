@@ -1,3 +1,8 @@
+# 管理コンソール
+* Webブラウザで下記にアクセスする
+    * 開発用: https://console.cloud.google.com/home/dashboard?project=shimada-taisai-dev
+    * 本番用: https://console.cloud.google.com/home/dashboard?project=shimada-taisai
+
 # GAEへのデプロイ
 * 注意事項)デプロイすると ディレクトリ/tmp内は初期化される
 ```
