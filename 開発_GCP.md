@@ -1,5 +1,5 @@
 # 管理コンソール
-* Webブラウザで下記にアクセスする
+* Webブラウザで下記にアクセスする(アクセス権限のあるアカウントでログインする必要あり)
     * 開発用: https://console.cloud.google.com/home/dashboard?project=shimada-taisai-dev
     * 本番用: https://console.cloud.google.com/home/dashboard?project=shimada-taisai
 
