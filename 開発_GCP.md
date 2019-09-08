@@ -1,4 +1,5 @@
 # GAEへのデプロイ
+* 注意事項)デプロイすると ディレクトリ/tmp内は初期化される
 ```
 > gcloud app deploy --project <プロジェクトID> --version <バージョンID> [--no-promte]
 ```
